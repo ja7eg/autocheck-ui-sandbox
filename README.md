@@ -117,3 +117,11 @@ A separate software license has not yet been provided. Public source visibility 
 If HandleProbe helps you organize username ideas, consider starring the repository so you can find the project again. Report reproducible bugs, compatibility issues, and feature requests in [GitHub Issues](https://github.com/ja7eg/autocheck-ui-sandbox/issues).
 
 **[Download the source ZIP](https://github.com/ja7eg/autocheck-ui-sandbox/archive/refs/heads/main.zip)** · [Browse the code](https://github.com/ja7eg/autocheck-ui-sandbox)
+
+## O‘zbekcha: Instagram va Telegram username generator
+
+HandleProbe — Telegram va Instagram uchun username (nik, foydalanuvchi nomi) g‘oyalarini yaratish, filtrlash, mahalliy ro‘yxatda saqlash va TXT/CSV/JSON formatida eksport qilish uchun Kotlin/React asosidagi loyiha. Web Companion internetdagi akkauntlar bandligini tekshirmaydi: tasdiqlanmagan nomlar UNKNOWN bo‘lib qoladi. Android UI tekshiruvining real qurilmalardagi mosligi hali sinovdan o‘tmagan.
+
+**Username g‘oyalari uchun veb-generatorni o‘rnatish mumkinmi?** Source ZIP yoki git clone orqali Web Companion’ni yuqoridagi Quick start bo‘yicha mahalliy ishga tushiring. Bu tayyor APK yoki akkaunt nomini avtomatik egallaydigan bot emas.
+
+**Is there a local username generator for developers to study?** Yes. The public TypeScript and Kotlin source includes candidate-generation and validation logic, local result storage, and CSV/JSON/TXT export. Android source is a prototype; the web tests and build were verified as described above.
