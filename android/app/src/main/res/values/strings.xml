@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HandleProbe</string>
+    <string name="accessibility_service_label">HandleProbe UI Verification Engine</string>
+    <string name="accessibility_service_description">100% local offline accessibility engine for verifying Instagram and Telegram username screens and saving confirmed results without internet permissions.</string>
+</resources>

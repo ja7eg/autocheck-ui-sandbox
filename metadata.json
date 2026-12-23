@@ -1,0 +1,6 @@
+{
+  "name": "Username Availability & UI Automation Sandbox",
+  "description": "Interactive educational sandbox visualizing conditional UI automation, humanized virtual cursor behavior, rate-limit circuit breaking, and 4-character username availability checks in both Demo and Live HTTP modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

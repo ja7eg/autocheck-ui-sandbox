@@ -1,0 +1,2 @@
+-keep class com.handleprobe.clicker.** { *; }
+-dontwarn org.json.**
